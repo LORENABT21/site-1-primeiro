@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KWave Store</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#7d09e9;
+    /* Suaviza a rolagem da página ao clicar no menu */
+    scroll-behavior: smooth; 
+}
+
+header{
+    background:#110318;
+    color: #e2b4fd; /* Cor ajustada para dar leitura sobre o fundo escuro */
+    text-align:center;
+    padding:25px;
+}
+
+nav{
+    background:#4f136b;
+    text-align:center;
+    padding:10px;
+}
+
+nav a{
+    color: #ffffff; /* Mudado para branco para destacar no fundo roxo */
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+nav a:hover {
+    color: #ffcc00; /* Efeito visual ao passar o mouse no menu */
+}
+
+section{
+    padding:20px;
+    text-align:center;
+    color: white; /* Cor do texto das seções para destacar no fundo roxo */
+}
+
+.produtos{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    padding:15px;
+    border-radius:10px;
+    width:220px;
+    box-shadow:0 0 10px rgb(190, 14, 14);
+    color: black; /* Mantém o texto dos cards legível */
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+footer{
+    background:#21175a;
+    color: rgb(215, 145, 236);
+    text-align:center;
+    padding:15px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>KWave Store</h1>
+<p>Sua loja favorita de produtos de K-pop!</p>
+</header>
+
+<nav>
+<!-- Links corrigidos em minúsculo e sem acento -->
+<a href="#inicio">Início</a>
+<a href="#produtos">Produtos</a>
+<a href="#contato">Contato</a>
+</nav>
+
+<!-- ID corrigido para "inicio" -->
+<section id="inicio">
+    <h2>Bem-vindo à KWave Store!</h2>
+    <p>
+       A KWave Store é uma loja especializada em produtos de K-pop.
+      Aqui você encontra álbuns, lightsticks, photocards e acessórios
+     dos seus grupos favoritos, tudo com qualidade e segurança.
+    </p>
+
+    <img src="ganner.jpg" alt="Banner K-pop" width="700" style="max-width: 100%; height: auto;">
+</section>
+
+<!-- Adicionado o ID "produtos" que estava faltando -->
+<section id="produtos">
+<h2>Produtos em destaque</h2>
+
+<div class="produtos">
+
+<div class="card">
+<img src="album.jpg" alt="Álbuns">
+<h3>Álbuns</h3>
+<p>Os melhores lançamentos.</p>
+</div>
+
+<div class="card">
+<img src="lightstick.jpg" alt="Lightsticks">
+<h3>Lightsticks</h3>
+<p>Originais dos principais grupos.</p>
+</div>
+
+<div class="card">
+<img src="photocard.jpg" alt="Photocards">
+<h3>Photocards</h3>
+<p>Colecione seus idols favoritos.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Adicionada a seção de contato que faltava para o terceiro link -->
+<section id="contato">
+    <h2>Contato</h2>
+    <p>E-mail: suporte@kwavestore.com | Instagram: @KWaveStore</p>
+</section>
+
+<footer>
+<p>© 2026 KWave Store - Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
